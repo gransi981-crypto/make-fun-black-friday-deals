@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday 2026, checked for real</title>
+<meta name="description" content="26 real Black Friday deals, every price checked against the store on 27 November 2026. New lows, strong deals, and the ones that are only worth it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="beacon" aria-hidden="true"><span class="beacon-dot"></span></span>
+      <div>
+        <h1>DealBeacon</h1>
+        <p class="tagline">Black Friday 2026 &mdash; checked for real.</p>
+      </div>
+    </div>
+    <p class="promise">Every price below was checked against the store or a named deals source on <strong>27 November 2026</strong>. No inflated &ldquo;was&rdquo; prices, no invented links. If a deal is only so-so, we say so.</p>
+  </div>
+</header>
+
+<main id="app">
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+  <section class="controls" aria-label="Find a deal">
+    <div class="control-row">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="q" type="search" placeholder="Search a product or brand&hellip; e.g. Sony, TV, mixer" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="category"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="mindisc">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="">All verdicts</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong deal only</option>
+          <option value="worth-it">Worth it only</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Most money saved</option>
+          <option value="low">Lowest price</option>
+          <option value="high">Highest price</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section id="view" aria-live="polite"></section>
+
+  <section class="method" aria-label="How we check">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Sale price first.</strong> The price shown is the one the store or a named deals source showed when we checked on 27 November 2026 — not a price from last week&rsquo;s sale.</li>
+      <li><strong>The &ldquo;usual&rdquo; price has to be real.</strong> We use the list price the store itself shows, or the price the product actually sold at recently. A &ldquo;was $999&rdquo; nobody ever paid does not count.</li>
+      <li><strong>Every link opens the store.</strong> Where a deal source published the exact listing, the link goes straight to it. Where it didn&rsquo;t, the link opens the store&rsquo;s own search for that exact model — and the card says so.</li>
+      <li><strong>The verdict is honest.</strong> <span class="badge v-new-low">NEW LOW</span> means the lowest price ever recorded. <span class="badge v-strong">STRONG DEAL</span> means a big genuine cut. <span class="badge v-worth-it">WORTH IT</span> means a real discount, but a modest one.</li>
+    </ol>
+    <p class="caveat">Prices move during Black Friday week — verify the price on the store page before you buy, and check the colour or configuration: several deals here apply to select colours only, and the card says which.</p>
+    <p class="caveat">DealBeacon is not affiliated with Amazon, Best Buy, Walmart, Target, or any brand listed. Product names belong to their owners.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>DealBeacon &middot; Black Friday 2026 &middot; All prices checked 27 November 2026 &middot; Prices in USD, before tax.</p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
